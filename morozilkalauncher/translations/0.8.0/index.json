@@ -1,0 +1,81 @@
+{
+  "languages": [
+    {
+      "code": "en-x-pirate",
+      "name": "Pirate Speak",
+      "minecraft": "en_pt",
+      "file": "en-x-pirate.json",
+      "sha256": "ed68b9300c5a507299cd7a2c8b1eda5e6fae3c59fc5dac12fced1abfe6468684"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "minecraft": "de_de",
+      "file": "de.json",
+      "sha256": "a0960018f6c405f32084803db9bd297e383bd88bf446aff57a2480c639ad28b5"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "minecraft": "ja_jp",
+      "file": "ja.json",
+      "sha256": "49b6ef2f2c5f3701583e0fc54ab4abac0e4d27a96acb3f2dc79529680860c931"
+    },
+    {
+      "code": "zh-CN",
+      "name": "简体中文",
+      "minecraft": "zh_cn",
+      "file": "zh-CN.json",
+      "sha256": "73e5db8bc08526ab6deee82b7399dc0bf02f97609d97d193bb07729329a3a4be"
+    },
+    {
+      "code": "zh-TW",
+      "name": "繁體中文",
+      "minecraft": "zh_tw",
+      "file": "zh-TW.json",
+      "sha256": "915d8a83af3d6049dcae7871fd321ab0044eb6777f227edec4d22f670f4dcfb5"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "minecraft": "ru_ru",
+      "file": "ru.json",
+      "sha256": "bad8eacb60f3e51b3103602f3a9baa3c742e819ca73d08cd59dbd80de326017c"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "minecraft": "uk_ua",
+      "file": "uk.json",
+      "sha256": "d863515cd8d3d7612a6371a69be981d72d0712062184e3d411f2f69b05c196a4"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "minecraft": "pt_br",
+      "file": "pt-BR.json",
+      "sha256": "234533524c7b31e551995202d35348f73ecb99b4c1961e2c24e1e578b737c373"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "minecraft": "tr_tr",
+      "file": "tr.json",
+      "sha256": "168edbdcea225eb0f5dbff2ef98921c31f2df857281d7f661ee4337ac5abf065"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "minecraft": "nl_nl",
+      "file": "nl.json",
+      "sha256": "87e33485b0f17eb47f0d5325297604737cde841a69be4d0c444d322aa95c1477"
+    },
+    {
+      "code": "nl-BE",
+      "name": "Nederlands (België)",
+      "minecraft": "nl_be",
+      "file": "nl.json",
+      "sha256": "87e33485b0f17eb47f0d5325297604737cde841a69be4d0c444d322aa95c1477"
+    }
+  ]
+}

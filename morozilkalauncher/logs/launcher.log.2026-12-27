@@ -1,0 +1,46 @@
+2026-12-27T08:29:06.324612Z  INFO startup: liquidlauncher: Starting Morozilka Launcher v0.8.0
+2026-12-27T08:29:06.333521Z  INFO startup: liquidlauncher: OS: linux x64 Rolling Release
+2026-12-27T08:29:06.333542Z  INFO startup: liquidlauncher: Creating application directory
+2026-12-27T08:29:06.333555Z DEBUG startup: liquidlauncher: Application directory: "/home/moroz/.local/share/morozilkalauncher"
+2026-12-27T08:29:06.333562Z DEBUG startup: liquidlauncher: Config directory: "/home/moroz/.config/morozilkalauncher"
+2026-12-27T08:29:06.333803Z  INFO startup: liquidlauncher: Starting GUI using Tauri framework 2.12.7
+2026-12-27T08:29:06.864642Z  INFO liquidlauncher_gui::options: Successfully loaded options from file
+2026-12-27T08:29:06.903469Z  INFO api_lookup: liquidbounce::client_api: Looking up available API endpoints
+2026-12-27T08:29:06.903576Z DEBUG system_check: liquidlauncher::gui::commands::system: Checking system...
+2026-12-27T08:29:06.903591Z  INFO system_check: liquidlauncher::gui::commands::system: Successfully checked system.
+2026-12-27T08:29:06.904188Z  INFO liquidlauncher::gui::commands::updater: Morozilka Launcher self-updates disabled; install new builds manually
+2026-12-27T08:29:07.246020Z DEBUG api_lookup: liquidbounce::client_api: API endpoint 'https://api.liquidbounce.net' is available
+2026-12-27T08:33:14.566785Z  INFO liquidlauncher::gui::commands::auth: Refreshing account...
+2026-12-27T08:33:14.566808Z  INFO liquidlauncher::gui::commands::auth: Account was refreshed - username devvsnipes
+2026-12-27T08:33:14.573835Z  INFO liquidlauncher::gui::commands::client: Loading launch manifest...
+2026-12-27T08:33:14.946454Z  INFO liquidlauncher_gui::commands::client: Loading version manifest...
+2026-12-27T08:33:15.756940Z  INFO liquidlauncher_gui::commands::client: Stopping instance 1
+2026-12-27T08:33:15.934009Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod LiquidBounce
+2026-12-27T08:33:15.966213Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Fabric Kotlin
+2026-12-27T08:33:15.995739Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod CEF-patch
+2026-12-27T08:33:15.998281Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Baritone
+2026-12-27T08:33:16.015157Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod ExploitPreventer
+2026-12-27T08:33:16.016618Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Fast IP Ping
+2026-12-27T08:33:16.017383Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod FerriteCore
+2026-12-27T08:33:16.018324Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod ImmediatelyFast
+2026-12-27T08:33:16.019792Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Iris
+2026-12-27T08:33:16.032322Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Litematica
+2026-12-27T08:33:16.041993Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Lithium
+2026-12-27T08:33:16.047047Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod MaLiLib
+2026-12-27T08:33:16.056115Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Mod Menu
+2026-12-27T08:33:16.060359Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Server Pinger Fixer
+2026-12-27T08:33:16.061248Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Sodium
+2026-12-27T08:33:16.069144Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod ViaFabricPlus
+2026-12-27T08:33:16.104590Z  INFO liquidlauncher_gui::commands::client: Copied custom mod donateparser-1.0.0
+2026-12-27T08:33:16.105163Z  INFO liquidlauncher_gui::commands::client: Copied custom mod minecrafter-1.0.24(4)
+2026-12-27T08:33:16.304070Z  INFO liquidbounce::marketplace::staging: Staged add-on 'Extras' as liquidbounce-addon-781-5182.jar
+2026-12-27T08:33:16.725098Z  INFO liquidbounce::prelauncher: Resolved Fabric API version 0.170.0+26.3 (build default: 0.165.0+26.3)
+2026-12-27T08:33:16.725113Z  INFO liquidlauncher_gui::commands::client: Using Fabric API 0.170.0+26.3
+2026-12-27T08:33:16.725212Z  INFO liquidlauncher_gui::commands::client: Downloading recommended mod Fabric API
+2026-12-27T08:33:16.912683Z  INFO liquidbounce::prelauncher: Resolved Fabric Loader version 0.20.1 (build default: 0.19.5)
+2026-12-27T08:33:16.912696Z  INFO liquidlauncher_gui::commands::client: Using Fabric Loader 0.20.1
+2026-12-27T08:33:16.912727Z  INFO liquidlauncher_gui::commands::client: Loading version profile...
+2026-12-27T08:33:16.912738Z DEBUG liquidlauncher_minecraft::version: Loading version profile from https://meta.fabricmc.net/v2/versions/loader/26.3/0.20.1/profile/json
+2026-12-27T08:33:16.973196Z DEBUG liquidbounce::prelauncher: Determined 26.3's download url to be https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json
+2026-12-27T08:33:16.973209Z  INFO liquidlauncher_gui::commands::client: Downloading inherited version 26.3...
+2026-12-27T08:33:16.973228Z DEBUG liquidlauncher_minecraft::version: Loading version profile from https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json
